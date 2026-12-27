@@ -29,7 +29,7 @@ Call log:
       - did not find some options
     - retrying select option action
       - waiting 100ms
-    52 × waiting for element to be visible and enabled
+    50 × waiting for element to be visible and enabled
        - did not find some options
      - retrying select option action
        - waiting 500ms
